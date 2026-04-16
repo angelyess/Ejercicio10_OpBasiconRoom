@@ -1,5 +1,7 @@
 package com.mexiti.cronoapp.ui.components
 
+import android.R.attr.id
+import android.R.attr.onClick
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -21,6 +23,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.mexiti.cronoapp.R
+import com.mexiti.cronoapp.model.Cronos
 
 /* This file contain components of App that show important information. */
 @Composable
@@ -40,8 +43,8 @@ fun MainTitle(title: String){
 @Composable
 fun MainTextField(value: String,
                   onValueChange: (String) -> Unit,
-                  label: String){
-
+                  label: String
+){
     OutlinedTextField(value = value,
         onValueChange =onValueChange,
         label = { Text(text = label) },
@@ -50,6 +53,7 @@ fun MainTextField(value: String,
             .padding(horizontal = 30.dp)
             .padding(bottom = 15.dp)
         )
+
 }
 
 @Composable

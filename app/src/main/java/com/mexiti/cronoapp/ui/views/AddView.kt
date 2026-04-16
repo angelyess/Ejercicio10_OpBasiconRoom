@@ -90,9 +90,7 @@ fun ContentAddView(it:PaddingValues,
                 cronometroVM.showTextField()
             }
         }
-        /*
-            Code to Save time if state.showTextField
-         */
+
         if( state.showTextField){
             MainTextField(value = state.title,
                 onValueChange = {cronometroVM.onValue(it)}  ,
